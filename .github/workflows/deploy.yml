@@ -1,4 +1,4 @@
-name: Deploy homepage and Notes to Pages
+name: Deploy homepage to Pages
 
 on:
   push:
@@ -29,22 +29,8 @@ jobs:
         run: |
           mkdir -p out
           cp -R site/. out/
-          test -f out/index.html
-
-      - name: Setup Quarto
-        uses: quarto-dev/quarto-actions/setup@v2
-        with:
-          version: 1.10.18
-
-      - name: Render Notes
-        run: |
-          test "$(quarto --version)" = "1.10.18"
-          quarto render quarto-notes
-          python3 quarto-notes/scripts/optimize-math-html.py --check
-          mkdir -p out/notes
-          cp -R quarto-notes/_site/. out/notes/
           touch out/.nojekyll
-          test -f out/notes/index.html
+          test -f out/index.html
 
       - name: Upload website
         uses: actions/upload-pages-artifact@v3
