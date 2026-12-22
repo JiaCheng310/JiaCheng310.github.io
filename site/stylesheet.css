@@ -45,6 +45,11 @@ h3 a:hover { color: var(--link); }
 /* Ready for real project images/videos when publication entries are added. */
 .previews { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 24px; }
 .previews img, .previews video { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 5px; }
+/* Software list: one line per project with a role badge and a star count, as on qiayuanl.github.io. */
+.list-item { margin-top: 1em; }
+.list-item img { vertical-align: middle; }
+.status-badge { display: inline-block; padding: 0.1rem 0.4rem; font-size: 0.75rem; line-height: 1.5; border: 1px solid #aaa; border-radius: 3px; color: #555; background: rgba(0, 0, 0, 0.03); }
+.status-badge:hover { border-color: var(--link); color: var(--link); }
 footer { margin-top: 48px; color: var(--muted); font-size: 13px; line-height: 1.8; }
 @media (max-width: 920px) { #main { margin: 0 24px; } }
 @media (max-width: 600px) {
