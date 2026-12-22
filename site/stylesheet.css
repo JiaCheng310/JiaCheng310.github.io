@@ -39,6 +39,10 @@ h3 a:hover { color: var(--link); }
 .entry { display: grid; grid-template-columns: 25% 1fr; gap: 2%; align-items: start; }
 .entry p { margin: 4px 0 0; }
 .thumbnail img, .thumbnail video { display: block; width: 100%; height: auto; border-radius: 5px; }
+/* Publication list as on qiayuanl.github.io: 16:9 video thumbnails and gray author lines. */
+#publications .thumbnail video { margin-top: 0.4em; aspect-ratio: 16 / 9; object-fit: cover; }
+#publications .entry + .entry { margin-top: 1.5em; }
+#publications .entry p { color: var(--inactive); }
 .education .thumbnail { display: flex; justify-content: center; padding: 4px; }
 .education .thumbnail img { width: 100px; max-width: 100%; }
 .note-links { display: flex; flex-wrap: wrap; gap: 10px 24px; }
